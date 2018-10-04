@@ -28,7 +28,7 @@ __Based on the information gathered through interaction with client, initial sur
 
 ### problem definition version 1.1
 
-“Design a machine which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable.”
+“Design a device which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable.”
 
 1.3 Identify constraints
 
@@ -40,7 +40,7 @@ __Based on the information gathered through interaction with client, initial sur
 
 ### Problem definition version 1.2
 
-“Design a machine which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day.”
+“Design a device which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day.”
 
  1.3 Establish functions 
 
@@ -52,7 +52,7 @@ __Based on the information gathered through interaction with client, initial sur
 
  ### Problem definition version 1.3
 
-“Design a machine which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. . It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day. The device read the bar codes and calculate the amount. It will move on the tracker. The device is controlled by the Bluetooth.”
+“Design a device which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. . It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day. The device read the bar codes and calculate the amount. It will move on the tracker. The device is controlled by the Bluetooth.”
 
 
 
