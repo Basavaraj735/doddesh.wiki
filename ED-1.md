@@ -1,5 +1,5 @@
 
-1.1** Identify client’s objectives**
+# 1.1 Identify client’s objectives
 
 **Step 1**: Prepare a list of design objectives
 
@@ -10,7 +10,7 @@
 |02|Device should be user friendly .
 |03|Device should be portable.|
 
-1.2 **Prioritize the identified design objectives**
+# 1.2 Prioritize the identified design objectives
 
 |Objective|Safety|User freindly|Portable|Score|
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ portable|0|0|1|1|
 __Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows __
 
 
-Problem definition version 1.1
+# Problem definition version 1.1
 
 “Design a machine which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable.”
 
@@ -37,11 +37,12 @@ Problem definition version 1.1
 2.The device should not exceed 2kgs.
  
 3.Device should work upto 5 hours
-Problem definition version 1.2
+
+# Problem definition version 1.2
 
 “Design a machine which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day.”
 
-1.3 Establish functions 
+# 1.3 Establish functions 
 
 1.It will read barcode and calculate the total amount.
 
@@ -49,7 +50,7 @@ Problem definition version 1.2
 
 3.The device work on the Bluetooth.
 
-Problem definition version 1.3
+# Problem definition version 1.3
 
 “Design a machine which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. . It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day. The device read the bar codes and calculate the amount. It will move on the tracker. The device is controlled by the Bluetooth.”
 
